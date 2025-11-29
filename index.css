@@ -1,0 +1,113 @@
+.wrapper{margin: 0 auto;}
+.topbar{background-color: rgb(18, 22, 25);display: flex;width: 100%;}
+.img1{background: rgb(18, 22, 25);width: 120px;}
+.list1{list-style: none;display: flex;margin-left: 207px;}
+.txt1{padding-right: 91px;background:rgb(18, 22, 25) ;color: white;}
+.divdev1{width: 20%;float: left;background-color: rgb(18, 22, 25);}
+.divdev2{display: flex;width: 80%;float: right;background-color: rgb(18, 22, 25);height: 72px;}
+.txt1:hover{text-decoration: underline;color: rgb(193, 153, 118);}
+.button1{border-radius:205;background-color:rgb(193, 153, 118) ;width: 225px;}
+.button1:hover{color: rgb(193, 153, 118);background-color: white;}
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;}
+  /* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 1900px;
+  text-align: center;
+}
+
+
+
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+.slideshow1 {
+  width: 100%;
+  height: 600px; /* Adjust this */
+  overflow: hidden; /* Hides any image overflow */
+  position: relative;
+}
+.mySlides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Crops nicely instead of squishing */
+}
+.divdev3{text-align: center;}
+.divdev4{display: flex;margin-left: 133px;margin-right: 133px;margin-top: 60px;}
+.img2{width: 299px;border-radius: 20px;margin-right: 20px;height: 355px;position: relative;}
+.divdev5{display: flex;margin-left: 133px;margin-right: 133px;margin-top: 60px;}
+.divdev6{height: 355px;background:rgba(193, 153, 118, 0.671);width: 299px;position: absolute;border-radius: 20px;z-index: -1;color: white;}
+.overlayprop1{display: flex;}
+.img2:hover{z-index: -1;}
+.img2:hover .devdev6{z-index: 1;}
+.button2{border: transparent;background-color: white;border-radius: 10%;height: 50px;width: 160px;}
+.txt2{color:rgb(193, 153, 118);margin-top: 100px;}

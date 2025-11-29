@@ -1,0 +1,66 @@
+.wrapper {width:1200px;margin: 0 auto;}
+.menu {width:100%;}
+.top {background:#121619;}
+.main {width:70%;}
+.coffee {width: 30%;}
+.menubox {display: flex;
+    justify-content: flex-end;list-style: none;color: white;}
+.no1 {color:#C19976;margin-top: 5%;
+    font-size: larger;border-bottom: 3px solid #c19976;
+    padding-bottom: 13px;}
+.no2 {margin-left:7%;margin-top: 5%;
+    font-size: larger;}
+.no3 {margin-left:7%;margin-top: 5%;
+    font-size: larger;}
+.no4 {margin-left:7%;margin-top: 5%;
+    font-size: larger;}
+.no5 {margin-left:7%;margin-top: 5%;
+    font-size: larger;}
+.no6 {margin-left:7%;margin-top: 5%;
+    font-size: larger;}
+body {margin: inherit;}
+.no6:hover {background: #C19976;
+    padding: 10px 2% 1% 2%;
+    border-radius: 40px;margin-top:4%;}
+.center {background: #D1D1D1;padding-top: 10%;padding-bottom: 8%;}
+.best {font-size: xxx-large;color:white; padding-bottom: 3%;}
+.lorem {color: white;
+    font-size: larger;font-family: sans-serif;padding-bottom: 4%;}
+.order {    padding: 15px 36px 15px 36px;
+    font-size: large;
+    border-radius: 14px;
+    border: none;
+    background: #C19976;
+    color: white;}
+.popukar {    margin-top: 4%;
+    text-align: center;color:#C19976}
+.popular {font-size: xx-large;}
+.dot {padding:0% 1%}
+.box {display: grid
+;margin-top: 5%;
+grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 200px);
+    margin-left: 3%;
+    margin-right: 3%;color: #853d3d;
+    }
+.dollar{text-align: right;
+    padding-right: 27px;
+padding-top:15px}
+.img1{background:url('images1/smallphoto3.jpg');margin: 11px 7px 4px 10px;background-size: cover;
+    background-position-y: 301px;border-radius: 20px;}
+.img2{background:url('images1/smallphoto4.jpg');margin: 11px 7px 4px 10px;
+border-radius: 20px;}
+.img3{background: url('images1/smallphoto5.jpg');margin: 11px 7px 4px 10px;
+border-radius: 20px;}
+.img4{background: url('images1/smallphoto6.jpg');margin: 11px 7px 4px 10px
+;border-radius: 20px;}
+.img5{background: url('images1/smallphoto7.jpg');margin: 11px 7px 4px 10px;
+border-radius: 20px;}
+.img6{background: url('images1/smallphoto8.jpg');margin: 11px 7px 4px 10px;
+border-radius: 20px;background-position-y:426px;}
+.now{padding: 7px 7px;
+    background: white;
+    border: none;
+    color: brown;}
+.none{display:none;}
+.tolo:hover .none{display:block;}
